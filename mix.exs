@@ -3,13 +3,13 @@ defmodule EctoPhoneNumber.Mixfile do
 
   @name "EctoPhoneNumber"
   @description "Phone number type with validation and formatting for Ecto"
-  @github_url "https://github.com/surgeventures/ecto-phone-number"
+  @github_url "https://github.com/freshaengineering/ecto-phone-number"
 
   def project do
     [
       app: :ecto_phone_number,
       version: "0.4.4",
-      elixir: "~> 1.4",
+      elixir: "~> 1.15",
       elixirc_paths: elixirc_paths(Mix.env()),
       build_embedded: Mix.env() == :prod,
       start_permanent: Mix.env() == :prod,
@@ -39,9 +39,9 @@ defmodule EctoPhoneNumber.Mixfile do
 
   defp deps do
     [
-      {:credo, "~> 1.6", only: :dev, runtime: false},
-      {:dialyxir, "~> 1.0", only: [:dev], runtime: false},
-      {:ex_doc, "~> 0.24.2", only: :dev, runtime: false},
+      {:credo, "~> 1.7", only: :dev, runtime: false},
+      {:dialyxir, "~> 1.4", only: :dev, runtime: false},
+      {:ex_doc, "~> 0.40", only: :dev, runtime: false},
       {:ecto, "~> 2.0 or ~> 3.0"},
       {:ex_phone_number, "~> 0.4"}
     ]

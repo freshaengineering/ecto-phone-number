@@ -9,7 +9,7 @@ defmodule EctoPhoneNumber.Mixfile do
     [
       app: :ecto_phone_number,
       version: "0.4.4",
-      elixir: "~> 1.17",
+      elixir: "~> 1.18",
       elixirc_paths: elixirc_paths(Mix.env()),
       build_embedded: Mix.env() == :prod,
       start_permanent: Mix.env() == :prod,
